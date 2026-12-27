@@ -1,0 +1,8 @@
+model = "openai/gpt-6.3-astra"
+model_provider = "nzela"
+
+[model_providers.nzela]
+name = "Nzela AI"
+base_url = "https://api.nzela.dev/v1"
+env_key = "NZELA_API_KEY"
+wire_api = "responses"
